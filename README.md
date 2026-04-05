@@ -66,7 +66,6 @@ energy optimization systems
 
 hosted renewable energy workshops across rural India
 
-- connected **150+ households interested in solar**
 - built community network for **clean energy adoption**
 - mentor teaching coding through **Yale Entrepreneurial Society**
 
