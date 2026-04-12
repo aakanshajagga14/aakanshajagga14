@@ -61,18 +61,3 @@ energy optimization systems
 ```
 
 ---
-
-## 🌍 community work
-
-hosted renewable energy workshops across rural India
-
-- built community network for **clean energy adoption**
-- mentor teaching coding through **Yale Entrepreneurial Society**
-
----
-
-## random facts
-
-- obsessed with **AI for climate tech**
-- love **hackathons + building fast**
----
