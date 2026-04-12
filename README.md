@@ -78,5 +78,3 @@ hosted renewable energy workshops across rural India
 - believe the next wave of climate innovation will come from **young builders**
 
 ---
-
-if you made it this far you're definitely stalking my github
