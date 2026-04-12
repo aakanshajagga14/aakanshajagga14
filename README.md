@@ -75,6 +75,4 @@ hosted renewable energy workshops across rural India
 
 - obsessed with **AI for climate tech**
 - love **hackathons + building fast**
-- believe the next wave of climate innovation will come from **young builders**
-
 ---
