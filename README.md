@@ -28,7 +28,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 **ML** · Python, PyTorch, TensorFlow, scikit-learn, pandas, NumPy  
 **Development** · C++, JavaScript, React, Node.js, Bash, Git, AWS. I’m learning Go through MeshKit.
 
-I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised [Ship Happens](https://luma.com/3a6pe067) in Gurgaon.
+<div>I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised <a href="https://luma.com/3a6pe067">Ship Happens</a> in Gurgaon.</div>
 <details>
 <summary><h3>My 16 hackathon results</h3></summary>
 
