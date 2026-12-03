@@ -1,21 +1,26 @@
 <img src="desk.svg" align="right" width="36%" alt="A ginger cat asleep next to an open laptop">
 
-### hey, i’m aakansha.
+<img src="greeting.svg" width="58%" alt="hey, i’m aakansha.">
 
-I build multilingual AI in Delhi NCR. My favourite test for a voice agent is giving it [one ambiguous sentence](https://sessionize.com/s/aakansha-jagga/asr-uncertainty-to-agent-decisions-in-multilingual/184879) and seeing whether it asks what I meant.
+### I build multilingual AI in Delhi NCR.
 
-I’ve worked as a research intern at Stanford University and an AI intern with IBM and 1M1B.
+My favourite test for a voice agent is giving it [one ambiguous sentence](https://sessionize.com/s/aakansha-jagga/asr-uncertainty-to-agent-decisions-in-multilingual/184879) and seeing whether it asks what I meant.
 
-**Two things you can try**
+### Experience
 
-- Give tomorrow’s poem a nudge in [Drift](https://github.com/aakanshajagga14/drift).
-- Find a move the robot refuses to make in [Clodbot](https://github.com/aakanshajagga14/clodbot-physical-ai-assistant).
+**Stanford University** · Research intern  
+**IBM and 1M1B** · AI intern
 
-**A few patches I’ve sent**
+### Two things you can try
+
+- **[Pyxis Lab](https://github.com/aakanshajagga14/pyxislab)** · Use your webcam to move pegs between two virtual laparoscopic instruments.
+- **[Clodbot](https://github.com/aakanshajagga14/clodbot-physical-ai-assistant)** · Try a robot command in a simulated workstation and see which safety rule allows or blocks it.
+
+### A few patches I’ve sent
 
 [Meshery docs](https://github.com/meshery/meshery/pull/24857) and [CI](https://github.com/meshery/meshery/pull/24876) · [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226) · [VoxBento live captions](https://github.com/fossasia/voxbento/pull/1454) · [DBpedia evaluation](https://github.com/dbpedia/agentic-kgqa/pull/5)
 
-**Research and tools**
+### Research and tools
 
 - [Low-resource translation](https://github.com/aakanshajagga14/rl-ethical-mt-low-resource) explores how translation models learn with sparse feedback.
 - [Joulewise](https://github.com/aakanshajagga14/joulewise_ml/blob/main/joulewise_ml.py) models rooftop solar returns in Delhi using simulated data.
@@ -26,7 +31,7 @@ I’ve worked as a research intern at Stanford University and an AI intern with 
 I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised [Ship Happens](https://luma.com/3a6pe067) in Gurgaon.
 
 <details>
-<summary><strong>My 16 hackathon results</strong></summary>
+<summary><h3>My 16 hackathon results</h3></summary>
 
 | Event | Result |
 | --- | --- |
