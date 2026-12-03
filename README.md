@@ -1,6 +1,6 @@
 <img src="desk.svg" align="right" width="36%" alt="A ginger cat asleep next to an open laptop">
 
-# hey, i’m aakansha.
+### hey, i’m aakansha.
 
 I build multilingual AI in Delhi NCR. My favourite test for a voice agent is giving it [one ambiguous sentence](https://sessionize.com/s/aakansha-jagga/asr-uncertainty-to-agent-decisions-in-multilingual/184879) and seeing whether it asks what I meant.
 
@@ -26,7 +26,7 @@ I’ve worked as a research intern at Stanford University and an AI intern with 
 I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised [Ship Happens](https://luma.com/3a6pe067) in Gurgaon.
 
 <details>
-<summary>My 16 hackathon results</summary>
+<summary><strong>My 16 hackathon results</strong></summary>
 
 | Event | Result |
 | --- | --- |
