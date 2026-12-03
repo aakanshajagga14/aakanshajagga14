@@ -2,7 +2,7 @@
 
 <img src="greeting.svg" width="58%" alt="hey, i’m aakansha.">
 
-### I build multilingual AI in Delhi NCR.
+### I build multilingual AI and study power grids.
 
 My favourite test for a voice agent is giving it [one ambiguous sentence](https://sessionize.com/s/aakansha-jagga/asr-uncertainty-to-agent-decisions-in-multilingual/184879) and seeing whether it asks what I meant.
 
