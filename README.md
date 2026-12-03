@@ -1,63 +1,53 @@
-# hey, i'm aakansha 👋
+<img src="desk.svg" align="right" width="176" alt="A ginger cat asleep next to an open laptop">
 
-AI × Climate Tech Builder  
-Building @ **Joulewise** — building AI systems for renewable energy adoption | AI Intern – **IBM & 1M1B** | Research Intern – **Stanford University** | Do hackathons for fun
+# hey, i’m aakansha.
 
-<p align="center">
+I build multilingual AI in Delhi NCR. My favourite test for a voice agent is giving it [one ambiguous sentence](https://sessionize.com/s/aakansha-jagga/asr-uncertainty-to-agent-decisions-in-multilingual/184879) and seeing whether it asks what I meant.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aakansha_Jagga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aakansha-jagga-0aa10527a/)
-[![Devpost](https://img.shields.io/badge/Devpost-Main_Profile-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/aakanshajagga14)
-[![Devpost](https://img.shields.io/badge/Devpost-Hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/aakanshajagga-work/)
+**Two things you can try**
 
-</p>
+- Give tomorrow’s poem a nudge in [Drift](https://github.com/aakanshajagga14/drift).
+- Find a move the robot refuses to make in [Clodbot](https://github.com/aakanshajagga14/clodbot-physical-ai-assistant).
 
+**A few patches I’ve sent**
 
-building tech at the intersection of **AI, climate, and energy systems**
+[Meshery docs](https://github.com/meshery/meshery/pull/24857) and [CI](https://github.com/meshery/meshery/pull/24876) · [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226) · [VoxBento live captions](https://github.com/fossasia/voxbento/pull/1454) · [DBpedia evaluation](https://github.com/dbpedia/agentic-kgqa/pull/5)
 
----
+I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised [Ship Happens](https://luma.com/3a6pe067) in Gurgaon.
 
-## 🏆 hackathons & competitions
+<details>
+<summary>My 16 hackathon results</summary>
 
-| # | event | result |
-|---|------|-------|
-| 1 | India AI Impact Festival 2025 | National Winner |
-| 2 | Harvard-Duke Joint Hackathon | Best AI Use + Product Design + Product Demo Award |
-| 3 | Intel AI Hackathon | 1st Place |
-| 4 | YUVAI National Hackathon by Govt of India 2023 | National Awardee |
-| 5 | Innovate to Renovate Hackathon | 1st Place
-| 6 | Code Red 2.0 National Ideathon | Runner up |
-| 7 | Insinio Hacks | 2rd Place |
-| 8 | Hack4Earth | 3rd Place |
-| 9 | Learn IT Global Hackathon V2 | 2nd Place |
-| 10 | Plant a Change Hackathon | Judge's Choice Award |
-| 11 | PoweringSTEMHacks2 | Best Theme Hack |
-| 12 | All Inclusive Hacks | Top Miscellaneous Hackathon Projects Relevant to Inclusivity |
-| 13 | Smart India Hackathon 2023 | Top 5 (School Category) |
-| 14 | Learn IT Global Hackathon V1 | Top 10 |
-| 15 | Insinio Hacks | Best AI Use |
-| 16 | CS Base Climate Hack | Best Wolfram Award |
+| Event | Result |
+| --- | --- |
+| India AI Impact Festival 2025 | National Winner |
+| Harvard-Duke Joint Hackathon | Best AI Use + Product Design + Product Demo Award |
+| Intel AI Hackathon | 1st Place |
+| YUVAI National Hackathon, Government of India, 2023 | National Awardee |
+| Innovate to Renovate Hackathon | 1st Place |
+| Code Red 2.0 National Ideathon | Runner-up |
+| Insinio Hacks | 2nd Place |
+| Hack4Earth | 3rd Place |
+| Learn IT Global Hackathon V2 | 2nd Place |
+| Plant a Change Hackathon | Judge’s Choice Award |
+| PoweringSTEMHacks2 | Best Theme Hack |
+| All Inclusive Hacks | Top Miscellaneous Hackathon Projects Relevant to Inclusivity |
+| Smart India Hackathon 2023 | Top 5, School Category |
+| Learn IT Global Hackathon V1 | Top 10 |
+| Insinio Hacks | Best AI Use |
+| CS Base Climate Hack | Best Wolfram Award |
 
+</details>
 
----
+<details>
+<summary>Research, tools, and other builds</summary>
 
-## 🛠 tech stack
+I’ve worked as a research intern at Stanford University and an AI intern with IBM and 1M1B. I use Python, PyTorch, TensorFlow, scikit-learn, pandas, and NumPy for research. I also work with C++, JavaScript, React, Node.js, Bash, Git, and AWS, and I’m learning Go through MeshKit.
 
-```txt
-languages: python • c++ • javascript
+- [Low-resource translation](https://github.com/aakanshajagga14/rl-ethical-mt-low-resource) explores how translation models learn with sparse feedback.
+- [Joulewise](https://github.com/aakanshajagga14/joulewise_ml/blob/main/joulewise_ml.py) models rooftop solar returns in Delhi using simulated data.
+- [Devpost](https://devpost.com/aakanshajagga14) · [Hackathon builds](https://devpost.com/aakanshajagga-work/) · [Latest pull requests](https://github.com/search?q=is%3Apr+author%3Aaakanshajagga14+-user%3Aaakanshajagga14+sort%3Aupdated-desc&type=pullrequests)
 
-ai/ml:
-pytorch • tensorflow • scikit-learn
+</details>
 
-data:
-pandas • numpy
-
-web:
-react • node.js
-
-focus:
-ai for climate
-renewable energy modeling
-energy optimization systems
-```
-
----
+[LinkedIn](https://www.linkedin.com/in/aakansha-jagga-0aa10527a/) · [Talks](https://sessionize.com/aakansha-jagga/)
