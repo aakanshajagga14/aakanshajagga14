@@ -23,7 +23,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 **Gemara** · [Schema](https://github.com/gemaraproj/gemara/pull/660), [checklist filters](https://github.com/gemaraproj/go-gemara/pull/171), [CUE](https://github.com/gemaraproj/website/pull/75), [OSCAL](https://github.com/gemaraproj/website/pull/77)  
 **BEAR** · [Scorecard coverage](https://github.com/ossf/wg-bear/pull/31)
 
-### Research and tools
+### Research work
 
 - [Low-resource translation](https://github.com/aakanshajagga14/rl-ethical-mt-low-resource) explores how translation models learn with sparse feedback.
 - [Joulewise](https://github.com/aakanshajagga14/joulewise_ml/blob/main/joulewise_ml.py) models rooftop solar returns in Delhi using simulated data.
