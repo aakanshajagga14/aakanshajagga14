@@ -16,9 +16,21 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 - **[Pyxis Lab](https://github.com/aakanshajagga14/pyxislab)** · Use your webcam to move pegs between two virtual laparoscopic instruments.
 - **[Clodbot](https://github.com/aakanshajagga14/clodbot-physical-ai-assistant)** · Try a robot command in a simulated workstation and see which safety rule allows or blocks it.
 
-### A few patches I’ve sent
+### Pull requests
 
-[Meshery docs](https://github.com/meshery/meshery/pull/24857) and [CI](https://github.com/meshery/meshery/pull/24876) · [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226) · [VoxBento live captions](https://github.com/fossasia/voxbento/pull/1454) · [DBpedia evaluation](https://github.com/dbpedia/agentic-kgqa/pull/5)
+**Merged**
+
+- **MeshKit** · Made relationship CSVs optional for local registry generation. [#1226](https://github.com/meshery/meshkit/pull/1226)
+- **Meshery** · Fixed the meeting-minutes archive so edits in Discourse reach the archive. [#24876](https://github.com/meshery/meshery/pull/24876)
+- **Meshery** · Clarified Google Sheets credentials and permissions for `mesheryctl registry generate`. [#24857](https://github.com/meshery/meshery/pull/24857)
+- **Scout** · Built the Next.js frontend for intake, candidate discovery, and comparison reports. [#1](https://github.com/nothariharan/scout/pull/1)
+
+**Open**
+
+- **Meshery** · Report missing spreadsheet tabs before downloading registry CSVs. [#24928](https://github.com/meshery/meshery/pull/24928)
+- **Gemara** · Clarify [applicability groups](https://github.com/gemaraproj/gemara/pull/660) and fix the tutorials for [CUE setup](https://github.com/gemaraproj/website/pull/75) and [OSCAL export](https://github.com/gemaraproj/website/pull/77).
+- **OpenSSF BEAR** · Document how to report [Scorecard coverage](https://github.com/ossf/wg-bear/pull/31) in the inherited-risk study.
+- **DBpedia** · Handle [unbound SPARQL rows](https://github.com/dbpedia/agentic-kgqa/pull/5) in evaluation metrics.
 
 ### Research and tools
 
