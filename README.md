@@ -16,7 +16,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 - **[Pyxis Lab](https://github.com/aakanshajagga14/pyxislab)** · Use your webcam to move pegs between two virtual laparoscopic instruments.
 - **[Clodbot](https://github.com/aakanshajagga14/clodbot-physical-ai-assistant)** · Try a robot command in a simulated workstation and see which safety rule allows or blocks it.
 
-### A few patches I’ve sent
+### A few patches I’ve worked on
 
 [Meshery docs](https://github.com/meshery/meshery/pull/24857) and [CI](https://github.com/meshery/meshery/pull/24876) · [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226) · [DBpedia evaluation](https://github.com/dbpedia/agentic-kgqa/pull/5) · Gemara [schema](https://github.com/gemaraproj/gemara/pull/660), [checklist filters](https://github.com/gemaraproj/go-gemara/pull/171), [CUE](https://github.com/gemaraproj/website/pull/75) and [OSCAL](https://github.com/gemaraproj/website/pull/77) · [BEAR Scorecard](https://github.com/ossf/wg-bear/pull/31)
 
