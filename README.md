@@ -28,12 +28,14 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 - [Low-resource translation](https://github.com/aakanshajagga14/rl-ethical-mt-low-resource) explores how translation models learn with sparse feedback.
 - [Joulewise](https://github.com/aakanshajagga14/joulewise_ml/blob/main/joulewise_ml.py) models rooftop solar returns in Delhi using simulated data.
 
+### Skills
 **ML** · Python, PyTorch, TensorFlow, scikit-learn, pandas, NumPy  
 **Development** · C++, JavaScript, React, Node.js, Bash, Git, AWS. I’m learning Go through MeshKit.
 
+### Awards & Hackathons 
 <div>I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised <a href="https://luma.com/3a6pe067">Ship Happens</a> in Gurgaon.</div>
 <details>
-<summary><h3>My 16 hackathon results</h3></summary>
+<summary><h4>My 16 hackathon results</h4></summary>
 
 | Event | Result |
 | --- | --- |
@@ -55,5 +57,5 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 | CS Base Climate Hack | Best Wolfram Award |
 
 </details>
-
+### Socials
 [LinkedIn](https://www.linkedin.com/in/aakansha-jagga-0aa10527a/) · [Talks](https://sessionize.com/aakansha-jagga/) · [Devpost](https://devpost.com/aakanshajagga14) · [Hackathon builds](https://devpost.com/aakanshajagga-work/) · [Latest pull requests](https://github.com/search?q=is%3Apr+author%3Aaakanshajagga14+-user%3Aaakanshajagga14+sort%3Aupdated-desc&type=pullrequests)
