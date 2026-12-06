@@ -57,5 +57,5 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 | CS Base Climate Hack | Best Wolfram Award |
 
 </details>
-### Socials
+
 [LinkedIn](https://www.linkedin.com/in/aakansha-jagga-0aa10527a/) · [Talks](https://sessionize.com/aakansha-jagga/) · [Devpost](https://devpost.com/aakanshajagga14) · [Hackathon builds](https://devpost.com/aakanshajagga-work/) · [Latest pull requests](https://github.com/search?q=is%3Apr+author%3Aaakanshajagga14+-user%3Aaakanshajagga14+sort%3Aupdated-desc&type=pullrequests)
