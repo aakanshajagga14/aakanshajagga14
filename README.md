@@ -18,7 +18,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 
 ### A few patches I’ve worked on
 
-- **Meshery** · [Docs](https://github.com/meshery/meshery/pull/24857), [CI](https://github.com/meshery/meshery/pull/24876), [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226)  
+- **Meshery** · 5 merged PRs across Meshery and MeshKit, including [JSON and YAML output for `mesheryctl connection list`](https://github.com/meshery/meshery/pull/25218), [registry spreadsheet validation](https://github.com/meshery/meshery/pull/24928), [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226), [CI](https://github.com/meshery/meshery/pull/24876), and [docs](https://github.com/meshery/meshery/pull/24857).
 - **DBpedia** · [Evaluation](https://github.com/dbpedia/agentic-kgqa/pull/5)  
 - **Gemara** · [Schema](https://github.com/gemaraproj/gemara/pull/660), [checklist filters](https://github.com/gemaraproj/go-gemara/pull/171), [CUE](https://github.com/gemaraproj/website/pull/75), [OSCAL](https://github.com/gemaraproj/website/pull/77)  
 - **BEAR** · [Scorecard coverage](https://github.com/ossf/wg-bear/pull/31)
