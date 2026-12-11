@@ -18,12 +18,9 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 
 ### A few patches I’ve worked on
 
-I’ve had [8 PRs merged across community projects](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aaakanshajagga14+-user%3Aaakanshajagga14).
-
 - **Meshery** · 5 merged PRs across Meshery and MeshKit, including [JSON and YAML output for `mesheryctl connection list`](https://github.com/meshery/meshery/pull/25218), [registry spreadsheet validation](https://github.com/meshery/meshery/pull/24928), [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226), [CI](https://github.com/meshery/meshery/pull/24876), and [docs](https://github.com/meshery/meshery/pull/24857).
 - **DBpedia** · [Handled unbound SPARQL rows in evaluation metrics](https://github.com/dbpedia/agentic-kgqa/pull/5).
 - **Darnit** · [Added offline tests for README evidence and review verdicts](https://github.com/darnitdevorg/darnit/pull/939).
-- **Scout** · [Contributed the frontend](https://github.com/nothariharan/scout/pull/1).
 - **Gemara** · [Schema](https://github.com/gemaraproj/gemara/pull/660), [checklist filters](https://github.com/gemaraproj/go-gemara/pull/171), [CUE](https://github.com/gemaraproj/website/pull/75), [OSCAL](https://github.com/gemaraproj/website/pull/77)  
 - **BEAR** · [Scorecard coverage](https://github.com/ossf/wg-bear/pull/31)
 
