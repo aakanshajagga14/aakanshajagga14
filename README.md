@@ -38,7 +38,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 ### Awards & Hackathons 
 <div>I won the India AI Impact Festival 2025, took first at the Intel AI Hackathon, and co-organised <a href="https://luma.com/3a6pe067">Ship Happens</a> in Gurgaon.</div>
 <details>
-<summary><h4>My 16 hackathon results</h4></summary>
+<summary><h4>My 17 hackathon results</h4></summary>
 
 | Event | Result |
 | --- | --- |
@@ -46,6 +46,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 | Harvard-Duke Joint Hackathon | Best AI Use + Product Design + Product Demo Award |
 | Intel AI Hackathon | 1st Place |
 | YUVAI National Hackathon, Government of India, 2023 | National Awardee |
+| OpenAI Build Week, Delhi | Runner-up |
 | Innovate to Renovate Hackathon | 1st Place |
 | Code Red 2.0 National Ideathon | Runner-up |
 | Insinio Hacks | 2nd Place |
