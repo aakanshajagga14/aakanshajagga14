@@ -10,6 +10,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 
 **Stanford University** · Research intern  
 **IBM and 1M1B** · AI intern
+**AI Summer Residency** · IIM Ahmedabad Ventures
 
 ### Two things you can try
 
