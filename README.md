@@ -25,7 +25,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 - **DBpedia** · [Handled unbound SPARQL rows in evaluation metrics](https://github.com/dbpedia/agentic-kgqa/pull/5).
 - **Darnit** · [Added offline tests for README evidence and review verdicts](https://github.com/darnitdevorg/darnit/pull/939).
 - **Gemara**
-  - [My first merged PR in Gemara](https://github.com/gemaraproj/website/pull/77) fixed the `gemaraconv` install step and showed how to export the first tutorial’s control catalog to OSCAL.
+  - [Fixed Gemara’s OSCAL export tutorial](https://github.com/gemaraproj/website/pull/77) by resolving missing Go dependencies and correcting setup instructions.
   - Other contributions include [schema docs](https://github.com/gemaraproj/gemara/pull/660), [Go SDK checklist filters](https://github.com/gemaraproj/go-gemara/pull/171) and [CUE setup](https://github.com/gemaraproj/website/pull/75).
 - **BEAR** · [Scorecard coverage](https://github.com/ossf/wg-bear/pull/31)
 
