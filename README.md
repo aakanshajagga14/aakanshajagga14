@@ -19,6 +19,7 @@ My favourite test for a voice agent is giving it [one ambiguous sentence](https:
 
 ### A few patches I’ve worked on
 
+- **HydraDB** · [Made web citations clickable in Open Glean](https://github.com/hydra-db/open-glean/pull/37), even in saved answers.
 - **Meshery**:
   - [Structured CLI output](https://github.com/meshery/meshery/pull/25218) shipped in [v1.0.87](https://github.com/meshery/meshery/releases/tag/v1.0.87)
   - 5 merged PRs across Meshery and MeshKit, including [JSON and YAML output for `mesheryctl connection list`](https://github.com/meshery/meshery/pull/25218), [registry spreadsheet validation](https://github.com/meshery/meshery/pull/24928), [MeshKit model generation](https://github.com/meshery/meshkit/pull/1226), [CI](https://github.com/meshery/meshery/pull/24876), and [docs](https://github.com/meshery/meshery/pull/24857).
